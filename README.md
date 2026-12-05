@@ -13,7 +13,7 @@
 <img src="https://skillicons.dev/icons?i=docker&theme=dark" width=50 alt="docker"/>
 <img src="https://skillicons.dev/icons?i=git&theme=dark" width="50" alt="git"/>
 <img src="https://skillicons.dev/icons?i=postgresql&theme=dark" width="50" alt="postgresql"/>
-<img src="https://skillicons.dev/icons?i=golang&theme=dark" width="50" alt="golang"/>
+<img src="https://skillicons.dev/icons?i=golang&theme=dark" width="50" alt="vscode"/>
 </div>
 
 
@@ -23,7 +23,7 @@
 <div align="center">
 <h3> My Soft </h3>
 
-<img src = "https://skillicons.dev/icons?i=arch,vscode,windows,idea&theme=dark" width=220 alt="soft"/>
+<img src = "https://skillicons.dev/icons?i=linux,vscode,idea&theme=dark" width=220 alt="soft"/>
 
 </div>
 
@@ -31,7 +31,7 @@
 
 <div align="center">
 <h2> Links </h2>
-<a href="mailto:qussa@zvzvz.ru?subject=[GitHub]">
+<a href="mailto:contact@qussa.ru?subject=[GitHub]">
 <img src="https://img.shields.io/badge/Mail-Link-000000?logo=gmail&logoColor=FFFFFF&style=flat-square" alt="Email" />
 </a>
 </div>
